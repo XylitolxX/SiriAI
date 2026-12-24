@@ -71,3 +71,9 @@ DOMAIN-SUFFIX,chatgpt.livekit.cloud
 DOMAIN-SUFFIX,host.livekit.cloud
 DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN,lens.google.com
+
+# > Region Check
+DOMAIN,gs-loc-cn.apple.com
+DOMAIN,bag.itunes.apple.com
+DOMAIN,wps.apple.com
+DOMAIN,setup.icloud.com
