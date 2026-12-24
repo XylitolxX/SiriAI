@@ -37,6 +37,8 @@ DOMAIN,mask-canary.icloud.com
 DOMAIN,probe.icloud.com
 DOMAIN,pong.icloud.com
 DOMAIN,metrics.icloud.com
+DOMAIN-KEYWORD,acsegateway.icloud.com
+DOMAIN-KEYWORD,quota.icloud.com
 
 # > Location, Weather & Static Assets
 DOMAIN-SUFFIX,ls.apple.com
