@@ -50,6 +50,10 @@ DOMAIN-SUFFIX,app.apple.com
 DOMAIN-SUFFIX,issuer.apple.com
 DOMAIN-SUFFIX,ropes.apple.com
 DOMAIN-SUFFIX,smp-device-content.apple.com
+DOMAIN-SUFFIX,privatecloudcompute.apple.com
+DOMAIN-SUFFIX,pcc-configurations.apple.com
+DOMAIN-SUFFIX,pcc-gateway.icloud.com
+DOMAIN-SUFFIX,pcc-gateway.apple.com
 
 # > Region Check
 DOMAIN,gs-loc-cn.apple.com
