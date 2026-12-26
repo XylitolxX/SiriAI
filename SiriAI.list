@@ -54,6 +54,8 @@ DOMAIN-SUFFIX,privatecloudcompute.apple.com
 DOMAIN-SUFFIX,pcc-configurations.apple.com
 DOMAIN-SUFFIX,pcc-gateway.icloud.com
 DOMAIN-SUFFIX,pcc-gateway.apple.com
+DOMAIN-SUFFIX,apple-cloudcompute.com
+DOMAIN-KEYWORD,apple-intelligence
 
 # > Region Check
 DOMAIN,gs-loc-cn.apple.com
