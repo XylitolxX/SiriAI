@@ -51,37 +51,6 @@ DOMAIN-SUFFIX,issuer.apple.com
 DOMAIN-SUFFIX,ropes.apple.com
 DOMAIN-SUFFIX,smp-device-content.apple.com
 
-# > OpenAI & Visual Intelligence
-DOMAIN-SUFFIX,openai.com
-DOMAIN-SUFFIX,chatgpt.com
-DOMAIN-SUFFIX,chat.com
-DOMAIN-SUFFIX,sora.com
-DOMAIN-SUFFIX,oaistatic.com
-DOMAIN-SUFFIX,oaiusercontent.com
-DOMAIN-SUFFIX,oaistatsig.com
-DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net
-DOMAIN,openai-api.arkoselabs.com
-DOMAIN-SUFFIX,chatgpt.livekit.cloud
-DOMAIN-SUFFIX,host.livekit.cloud
-DOMAIN-SUFFIX,turn.livekit.cloud
-DOMAIN,lens.google.com
-
-# > Gemini, Claude & xAI
-DOMAIN-SUFFIX,gemini.google.com
-DOMAIN,gemini.gstatic.com
-DOMAIN,generativelanguage.googleapis.com
-DOMAIN,proactivebackend-pa.googleapis.com
-DOMAIN,robinfrontend-pa.googleapis.com
-DOMAIN,aistudio.google.com
-DOMAIN,alkalimakersuite-pa.clients6.google.com
-DOMAIN-SUFFIX,deepmind.google
-DOMAIN-SUFFIX,anthropic.com
-DOMAIN-SUFFIX,claude.ai
-DOMAIN-SUFFIX,claude.com
-DOMAIN-SUFFIX,claudeusercontent.com
-DOMAIN-SUFFIX,x.ai
-DOMAIN-SUFFIX,grok.com
-
 # > Region Check
 DOMAIN,gs-loc-cn.apple.com
 DOMAIN,bag.itunes.apple.com
