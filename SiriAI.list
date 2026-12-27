@@ -58,7 +58,6 @@ DOMAIN-SUFFIX,apple-cloudcompute.com
 DOMAIN-KEYWORD,apple-intelligence
 
 # > Region Check
-DOMAIN,gs-loc-cn.apple.com
 DOMAIN,bag.itunes.apple.com
 DOMAIN,wps.apple.com
 DOMAIN,setup.icloud.com
